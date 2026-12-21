@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Akram Hssaine</title>
-<meta name="description" content="Akram Hssaine, final-year student in Kénitra, Morocco. Projects, certificates and press.">
+<meta name="description" content="Akram Hssaine, final-year student in Kénitra, Morocco, building MADDI, a rescue drone swarm. Projects, certificates and press.">
 <meta property="og:title" content="Akram Hssaine">
-<meta property="og:description" content="Robots, automation and code, built in Kénitra, Morocco.">
+<meta property="og:description" content="I build MADDI, a rescue drone swarm, in Kénitra, Morocco.">
 <meta property="og:image" content="hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -235,9 +235,9 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
   <div class="hero-l">
     
     <div>
-      <h1 id="h1">Robots, automation and code, built in Kénitra, Morocco.</h1>
-      <p class="sub">I'm Akram Hssaine, a final-year student in Sciences Mathématiques A. I want to study electrical and computer engineering.</p>
-      <div class="cta"><a class="btn" href="#projects">See my work</a></div>
+      <h1 id="h1">I build MADDI, a rescue drone swarm, in Kénitra, Morocco.</h1>
+      <p class="sub">I'm Akram Hssaine, a final-year student in Sciences Mathématiques A. Since grade 9, I have been building MADDI, a swarm of autonomous drones that searches a disaster area for survivors. I want to study electrical and computer engineering and robotics.</p>
+      <div class="cta"><a class="btn" href="#maddi">See MADDI</a> <a class="btn ghost" href="https://youtu.be/sC7vRuAroLE" target="_blank" rel="noopener">Watch the film</a></div>
     </div>
     <p class="find">Find me on <a href="https://www.linkedin.com/in/akram-hssaine-538584325/" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://github.com/Enkefalos-official" target="_blank" rel="noopener">GitHub</a> and <a href="https://www.instagram.com/akram_hsyn/" target="_blank" rel="noopener">Instagram</a>.<br>Email <a href="#contact">akramhssaine@gmail.com</a></p>
   </div>
@@ -254,9 +254,10 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
     </div>
     <div class="card b2 rv">
       <div class="slides" id="slides">
-        <div class="slide on"><q>One of 1,000 teenagers from 99 countries at the International Festival of Youth 2026, chosen from about 16,500 applicants.</q><div class="who">IFY-2026<span>Ekaterinburg, Russia · September 2026</span></div></div>
+        <div class="slide on"><q>Six drones searched Telouet, a real earthquake-hit village, in 22 minutes, where one drone needs two hours, and when one failed, the others took over its part and still covered everything.</q><div class="who">MADDI<span>Rescue drone swarm · since grade 9</span></div></div>
+        <div class="slide"><q>One of 1,000 teenagers from 99 countries at the International Festival of Youth 2026, chosen from about 16,500 applicants.</q><div class="who">IFY-2026<span>Ekaterinburg, Russia · September 2026</span></div></div>
         <div class="slide"><q>We trained 67 participants into 12 teams at the first African edition of DigiEduHack.</q><div class="who">DigiEduHack Kénitra<span>Ibn Tofail University · Co-Director</span></div></div>
-        <div class="slide"><q>A 7-person sales team on commission, my own lead scraper, a no-repeat call system and 11 paying clients.</q><div class="who">DyraBuild<span>My web agency · Summer 2026</span></div></div>
+        <div class="slide"><q>A 7-person sales team on commission, my own lead scraper, a no-repeat call system and 17 paying clients.</q><div class="who">DyraBuild<span>My web agency · Summer 2026</span></div></div>
       </div>
       <div class="nav"><div class="dots" id="dots"></div><div class="arrows"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div></div>
     </div>
@@ -280,14 +281,28 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
 
 <section class="statement"><div class="wrap">
   <div class="label">Overview</div>
-  <p id="stmt">I learn by building. An electromagnetic lever for a robot, a call system for a sales team, a hackathon for 67 people and a maths problem about frogs on lily pads. Here is what is behind each one.</p>
+  <p id="stmt">I learn by building. A rescue drone swarm that keeps searching when one of its drones goes down, an electromagnetic lever for a robot, a call system for a sales team, a hackathon for 67 people and a maths problem about frogs on lily pads. Here is what is behind each one.</p>
 </div></section>
 
 <section class="projects" id="projects"><div class="wrap">
   <div class="sec-head rv"><h2>Projects</h2><p>Tap any photo to see it full size.</p></div>
   <div class="stack" id="stack">
 
-    <article class="proj" style="--i:0" data-gal="ify">
+    <article class="proj" id="maddi" style="--i:0" data-gal="maddi">
+      <div class="l">
+        <div class="tag">MADDI</div>
+        <div class="meta">Founder &amp; Project Lead · autonomous rescue drone swarm · since grade 9 (2023)</div>
+        <h3>A drone swarm that keeps searching for survivors when one of its drones goes down.</h3>
+        <p class="desc">After the 2023 Al Haouz earthquake, I started designing MADDI, a swarm of small autonomous drones that searches a disaster area and tells rescuers where the survivors are. I simulated it in ROS 2 and Gazebo on Telouet, a real village in Ouarzazate province hit by the earthquake, with its real buildings and terrain. Over 2,200 simulated missions, one drone needed two hours to search the village and six drones took 22 minutes. When a drone failed, its neighbours took over its part and still reached 100% coverage. When one drone finds a survivor, two others now converge on that spot, which raised the share of people found beside rubble from 65% to about 90%.</p>
+        <p class="desc">MADDI lives in simulation because Moroccan law restricts importing drone parts, so I could not legally buy what a physical swarm needs. The next stage replaces the detection probability I set with a real onboard person detector. The project is now mentored by Professor Jane Cleland-Huang at the University of Notre Dame, and robotics professors at other US universities have answered with ideas I built into the swarm.</p>
+        <div class="acts"><a class="btn" href="https://youtu.be/sC7vRuAroLE" target="_blank" rel="noopener">Watch the film</a><a class="btn ghost" href="https://github.com/Enkefalos-official/MADDI" target="_blank" rel="noopener">Read the code</a></div>
+        <div class="thumbs"></div>
+      </div>
+      <div class="r contain"></div>
+      <script type="application/json">[["https://img.youtube.com/vi/sC7vRuAroLE/maxresdefault.jpg","MADDI searching Telouet, from the film"]]</script>
+    </article>
+
+    <article class="proj" style="--i:1" data-gal="ify">
       <div class="l">
         <div class="tag">IFY-2026</div>
         <div class="meta">Delegate &amp; speaker · Ekaterinburg, Russia · 11–17 September 2026</div>
@@ -307,7 +322,7 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
         ["ify-flags.jpg","Morocco and Brazil"]]</script>
     </article>
 
-    <article class="proj" style="--i:1" data-gal="dg">
+    <article class="proj" style="--i:2" data-gal="dg">
       <div class="l">
         <div class="tag">DigiEduHack Kénitra</div>
         <div class="meta">Co-Director · Ibn Tofail University · November 2025</div>
@@ -327,12 +342,12 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
         ["dg-duo.jpg","With my co-director"]]</script>
     </article>
 
-    <article class="proj" style="--i:2" data-gal="db">
+    <article class="proj" style="--i:3" data-gal="db">
       <div class="l">
         <div class="tag">DyraBuild</div>
         <div class="meta">Founder · web agency · summer 2026</div>
         <h3>Websites designed, built and delivered in seven days.</h3>
-        <p class="desc">I design and build the sites. To sell them I recruited a sales team of seven paid on commission, wrote my own lead scraper and built a call system so no business is called twice. Eleven clients paid, and the first signed agreement was for 1,000 dirhams.</p>
+        <p class="desc">I design and build the sites. To sell them I recruited a sales team of seven paid on commission, wrote my own lead scraper and built a call system so no business is called twice. Seventeen clients paid, for $5,000 in total, and the first signed agreement was for 1,000 dirhams.</p>
         <div class="thumbs"></div>
       </div>
       <div class="r contain"></div>
@@ -341,7 +356,7 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
         ["db-sheet.jpg","Lead sheet for small clinics in Kénitra, with priority and call status (names and numbers blurred)"]]</script>
     </article>
 
-    <article class="proj" style="--i:3" data-gal="rq">
+    <article class="proj" style="--i:4" data-gal="rq">
       <div class="l">
         <div class="tag">RAMAQS</div>
         <div class="meta">Paid intern · summer 2026</div>
@@ -357,7 +372,7 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
         ["rq-pump.jpg","Motor water pump"]]</script>
     </article>
 
-    <article class="proj" style="--i:4" data-gal="rc">
+    <article class="proj" style="--i:5" data-gal="rc">
       <div class="l">
         <div class="tag">RoboCAD</div>
         <div class="meta">1st place · ENSA Kénitra · 10–11 December 2023</div>
@@ -369,7 +384,7 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
       <script type="application/json">[["cert-3e6db0.jpg","RoboCAD Attestation de Winner, ENSA Kénitra, December 2023"]]</script>
     </article>
 
-    <article class="proj" style="--i:5" data-gal="mt">
+    <article class="proj" style="--i:6" data-gal="mt">
       <div class="l">
         <div class="tag">MTYM</div>
         <div class="meta">Regional finalist · Team SuperMaths · October 2026</div>
@@ -384,18 +399,18 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
         ["mt-slides.jpg","Our presentation slides"]]</script>
     </article>
 
-    <article class="proj" style="--i:6">
+    <article class="proj" style="--i:7">
       <div class="l">
         <div class="tag">Club RAISE</div>
-        <div class="meta">Member · charity &amp; recycling</div>
-        <h3>Food collected, 127 orphans clothed, recycling brought to school.</h3>
-        <p class="desc">Our charity event, in the club's own video.</p>
+        <div class="meta">Co-Founder &amp; Fundraising Lead · charity &amp; recycling</div>
+        <h3>$12,000 raised for 127 orphans, recycling brought to school.</h3>
+        <p class="desc">I led the fundraising of RAISE, the club I co-founded, online and door to door. The $12,000 bought clothes and food for 127 orphans, and after the campaign I spent a full day with the children. Our charity event is in the club's own video.</p>
         <div class="acts"><a class="btn" href="https://www.instagram.com/raisee_club/" target="_blank" rel="noopener">Club RAISE on Instagram</a></div>
       </div>
       <div class="r" id="raise"><div class="bg" style="background-image:url(raise-poster.jpg)"></div><img class="main" src="raise-anim.webp" alt="Club RAISE charity event video"><div class="cap">Club RAISE charity event</div></div>
     </article>
 
-    <article class="proj" style="--i:7" data-gal="st">
+    <article class="proj" style="--i:8" data-gal="st">
       <div class="l">
         <div class="tag">Physics &amp; code, on my own</div>
         <div class="meta">Self-taught · grades 10–12</div>
@@ -424,7 +439,7 @@ footer{padding-block:36px 48px;color:var(--dim);font-size:13px;display:flex;just
   <div class="sec-head rv"><h2>Honors</h2><p>The five on my application.</p></div>
   <div class="hgrid">
     <div class="hon rv"><div class="img" data-src="npho.jpg" data-cap="Receiving the Physics Olympiad award"><img src="npho.jpg" alt="" loading="lazy"></div><div class="t"><b>Excellence Award</b><span>National Physics Olympiad</span></div></div>
-    <div class="hon rv"><div class="img strip" data-src="mmc.jpg" data-cap="Official MMC Junior 2026 results, Maths&amp;Maroc"><img src="mmc.jpg" alt="" loading="lazy"></div><div class="t"><b>MMC Junior 2026</b><span>Maths&amp;Maroc Competition, about 2,000 participants</span><a href="https://participant.mathmaroc.org/events/mmc-junior-2026/results" target="_blank" rel="noopener">Official results</a></div></div>
+    <div class="hon rv"><div class="img strip" data-src="mmc.jpg" data-cap="Official MMC Junior 2026 results, Maths&amp;Maroc"><img src="mmc.jpg" alt="" loading="lazy"></div><div class="t"><b>MMC Junior 2026</b><span>Bronze medal, 61st of about 2,000, Maths&amp;Maroc Competition</span><a href="https://participant.mathmaroc.org/events/mmc-junior-2026/results" target="_blank" rel="noopener">Official results</a></div></div>
     <div class="hon rv"><div class="img" data-src="ify-press.jpg" data-cap="IFY-2026 press conference"><img src="ify-press.jpg" alt="" loading="lazy"></div><div class="t"><b>Picked to present to the media</b><span>Out of 1,000 teens at IFY-2026</span></div></div>
     <div class="hon rv"><div class="img contain" data-src="cert-3e6db0.jpg" data-cap="RoboCAD Attestation de Winner"><img src="cert-3e6db0.jpg" alt="" loading="lazy"></div><div class="t"><b>RoboCAD, 1st place</b><span>As a 9th grader on a university team</span></div></div>
     <div class="hon rv"><div class="img" data-src="mt-team.jpg" data-cap="Team SuperMaths, MTYM"><img src="mt-team.jpg" alt="" loading="lazy"></div><div class="t"><b>Regional finalist</b><span>Moroccan Tournament of Young Mathematicians</span></div></div>
